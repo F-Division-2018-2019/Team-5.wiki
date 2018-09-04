@@ -34,7 +34,7 @@ Existing models
 Publisher: PTI 
 Date: February 21, 2018
      Image source: Massachusetts Institute of Technology
-     Received from URL: https://indianexpress.com/article/technology/science/robot-system-  can-pick-and-sort-objects-study-5073147/ 
+     Received from URL: https://indianexpress.com/article/technology/science/robot-system-  can-pick-and-sort-objects-study-5073147/[8]
 2)SCARA co-bot 
  
 
@@ -43,7 +43,7 @@ Author:
 Publisher: Kawasaki Robot
 Date: -
 Title: 
-     Received from URL: https://www.google.com/search?q=robot+that+sense+and+carries+the+object+to+respective+bins+in+cargo+warehouse&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjmiK70hprdAhUUbo8KHUgODfMQ_AUICigB&biw=1536&bih=747#imgrc=P9_DR0vqtlgAKM:
+     Received from URL: https://www.google.com/search?q=robot+that+sense+and+carries+the+object+to+respective+bins+in+cargo+warehouse&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjmiK70hprdAhUUbo8KHUgODfMQ_AUICigB&biw=1536&bih=747#imgrc=P9_DR0vqtlgAKM:[9]
 
 3)
 
@@ -52,7 +52,7 @@ Title:
 	Author: Julian Smith
 Publisher: Scientific American
 Date: - 
-     Received from URL: https://www.scientificamerican.com/article/robot-learning/
+     Received from URL: https://www.scientificamerican.com/article/robot-learning/[7]
 
  4)
 ![](https://www.robotics.org/userAssets/riaUploads/image/Jul2018_Robotic-Materials-RM2_Img5.png)
@@ -61,7 +61,7 @@ Publisher:  Tanya M. Anandan, Contributing Editor
 Robotic Industries Association
      Date: -27/07/2018
 Title: 
-     Received from URL: https://www.robotics.org/content-detail.cfm/Industrial-Robotics-Industry-Insights/Force-and-Tactile-Sensors-Give-Robots-a-Feel-for-the-Job/content_id/7337
+     Received from URL: https://www.robotics.org/content-detail.cfm/Industrial-Robotics-Industry-Insights/Force-and-Tactile-Sensors-Give-Robots-a-Feel-for-the-Job/content_id/7337[6]
 
 6)UP1
  
@@ -71,33 +71,24 @@ Author: Kartik Tiwari
      Publisher:  Tully Foote  
      Date: January 14, 2016
 Title: 
-     Received from URL: http://www.ros.org/news/robots/mobile-manipulators/
+     Received from URL: http://www.ros.org/news/robots/mobile-manipulators/[5]
 
 
 
 PICK AND PLACE ROBOTIC ARM TRANSMITTER BLOCK DIAGRAM 
 
 The transmitting end consists of push buttons which are used for sending commands to the receiver for controlling the movement of the robot in forward, backward, left or right directions. The receiving end consists of four motors that are interfaced to the micro controller. Among these four motors, two motors are used for the arm and gripper movement of the robotic arm kit and the other two motors are used for the robotic vehicle movement.
-http://www.edgefx.in/wp-content/uploads/2014/12/Pick-N-Place-Robot-Robotic-Arm-Receiver-Block-Diagram-by-Edgefxkits.com_.jpg
+http://www.edgefx.in/wp-content/uploads/2014/12/Pick-N-Place-Robot-Robotic-Arm-Receiver-Block-Diagram-by-Edgefxkits.com_.jpg[3]
 
 The radio frequency transmitter acts as RF remote control, this RF technology with proper antenna can be used over a range of 200 meters. The receiver circuit decodes the encoded data received from the transmitter before feeding it to another microcontroller for driving DC motors driver IC to perform the necessary operation. The main advantage of this robotic arm is its soft catching arm that is designed to avoid extra pressure on the suspended object for safety reasons.
-In future, this robotic arm project can be enhanced by interfacing this kit with a wireless camera such that the person controlling the robot can view the operation of the arm and gripper remotely.
+In future, this robotic arm project can be enhanced by interfacing this kit with a wireless camera such that the person controlling the robot can view the operation of the arm and gripper remotely.[2]
 
 WORKING OF PICK AND PLACE ROBOTIC ARM PROJECT
 
 The simple steps can be followed for designing a working pick and place robotic arm using major hardware components such as motors, switches, battery, piece of metal and other discrete electrical and electronic components. These steps of how to make a robotic arm includes building wheels of robot using strips and motors and arm gripper.[3]
 
 
-Cargo mover prototype
 
-1)	https://youtu.be/P2r9u4wkjcc
-2)	https://youtu.be/Mmsnl_G-_V4
-3)	https://youtu.be/iDWMTnky2Ec
-4)	https://youtu.be/K-2HvJijF-o
-5)	https://youtu.be/tf7IEVTDjng
-REFERENCES:
-[1] www.i.stack.imgur.com
-[3]www.edge.fx.in/how-to-make-robotic-arm-along-working/
 
 
 
