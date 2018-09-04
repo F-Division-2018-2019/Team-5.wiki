@@ -48,7 +48,7 @@ Title:
 
 3)
 
- 
+ ![](https://www.robotics.org/userAssets/riaUploads/image/Jul2018_ATI-Piston-Stuffing_Img1.png)
 
 	Author: Julian Smith
 Publisher: Scientific American
