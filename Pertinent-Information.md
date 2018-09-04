@@ -17,7 +17,7 @@ Each industrial robot application requires unique end of arm tooling, specific r
 
 
 	
-fig(2.1)	
+1)	
 
 
 
@@ -41,9 +41,9 @@ Date: February 21, 2018
 
 
 Author: 
-Publisher: Kawasaki Robot
-Date: -
-Title: 
+  Publisher: Kawasaki Robot
+  Date: -
+  Title: 
      Received from URL: https://www.google.com/search?q=robot+that+sense+and+carries+the+object+to+respective+bins+in+cargo+warehouse&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjmiK70hprdAhUUbo8KHUgODfMQ_AUICigB&biw=1536&bih=747#imgrc=P9_DR0vqtlgAKM:[9]
 
 3)
@@ -64,7 +64,7 @@ Robotic Industries Association
 Title: 
      Received from URL: https://www.robotics.org/content-detail.cfm/Industrial-Robotics-Industry-Insights/Force-and-Tactile-Sensors-Give-Robots-a-Feel-for-the-Job/content_id/7337[6]
 
-6)UP1
+5)UP1
  
 ![](http://www.ros.org/news/resources/2010/re2_automatic.drop.jpg)
 
@@ -89,18 +89,18 @@ In future, this robotic arm project can be enhanced by interfacing this kit with
 The simple steps can be followed for designing a working pick and place robotic arm using major hardware components such as motors, switches, battery, piece of metal and other discrete electrical and electronic components. These steps of how to make a robotic arm includes building wheels of robot using strips and motors and arm gripper.[3]
 
  # COMPONENTS
- 1.  ## Manipulator:
+ 1. #  Manipulator:
 Just like the human arm, the robot consists of what is called a manipulator having several joints and links.
- 2.  ## Endeffector:
+ 2.  # Endeffector:
 The base of the manipulator is fixed to base support and at its other free end, the Endeffector is attached.
 The Endeffector is expected to perform tasks normally performed by the palm and finger arrangements of the human arm.
 The end-effector could be thought of as the "hand" on the end of the robotic arm. There are many possible end-effectors including a gripper, a vacuum pump, tweezers, scalpel, blowtorch, welder, spray gun, or just about anything that helps it do its job. Some robots can change end-effectors, and be reprogrammed for a different set of tasks.
 
-3. ## The Locomotion Device:
+3. # The Locomotion Device:
 In the case of Human Beings the power for the movement of the arm, the palm and fingers is provided by muscles. For the robot the power for the movement (locomotion) is provided by the motors. The motors used for providing locomotion in robots are of three types depending on the source of energy: Electric, Hydraulic or Pneumatic.
- 4.  ## The Controller:
+ 4.#  The Controller:
 The digital computer (both the hardware and the software) acts as a controller to the robot. The controller functions in a manner analogous to the human brain. With the help of this controller, the robot is able to carry out the assigned tasks. The controller directs and controls the movement of the Manipulator and the Endeffector. In other words, the controller controls the robot.
- 5. ## The Sensors:
+ 5.#  The Sensors:
 Without the data supplied by the sense organs, the brain would be incapable of intelligence. In other words the controller (the computer) of the robot cannot do any meaningful task, if the robot is not with a component analogous to the sense organs of the human body. Thus, the fifth and the most important component of the robot is the set of sensors. Sensors are nothing but measuring instruments which measures quantities such as position, velocity, force, torque, proximity, temperature, etc. [4]
 
 # SOURCES:
