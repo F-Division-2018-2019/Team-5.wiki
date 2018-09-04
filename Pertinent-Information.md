@@ -1,8 +1,8 @@
                                         PICK AND PLACE                                                   
 
-  Pertinent information
+ #  Pertinent information
 
- Introduction
+ ## Introduction
 
 ![](http://4.imimg.com/data4/CA/YF/MY-8445550/pick-and-place-robotic-arm-500x500.jpg)
 
@@ -13,7 +13,7 @@ Robot Work integrates new and reconditioned robot system for wide spectrum of ro
 Each industrial robot application requires unique end of arm tooling, specific reach and payloads, and flexibility. Robot work has a large robot and work cell inventory from name brand robotic companies that allows us to integrate quickly.[2]
 
 
-Existing models
+# Existing models
 
 
 	
@@ -75,7 +75,7 @@ Title:
 
 
 
-PICK AND PLACE ROBOTIC ARM TRANSMITTER BLOCK DIAGRAM 
+### PICK AND PLACE ROBOTIC ARM TRANSMITTER BLOCK DIAGRAM 
 
 The transmitting end consists of push buttons which are used for sending commands to the receiver for controlling the movement of the robot in forward, backward, left or right directions. The receiving end consists of four motors that are interfaced to the micro controller. Among these four motors, two motors are used for the arm and gripper movement of the robotic arm kit and the other two motors are used for the robotic vehicle movement.
 http://www.edgefx.in/wp-content/uploads/2014/12/Pick-N-Place-Robot-Robotic-Arm-Receiver-Block-Diagram-by-Edgefxkits.com_.jpg[3]
@@ -83,34 +83,34 @@ http://www.edgefx.in/wp-content/uploads/2014/12/Pick-N-Place-Robot-Robotic-Arm-R
 The radio frequency transmitter acts as RF remote control, this RF technology with proper antenna can be used over a range of 200 meters. The receiver circuit decodes the encoded data received from the transmitter before feeding it to another microcontroller for driving DC motors driver IC to perform the necessary operation. The main advantage of this robotic arm is its soft catching arm that is designed to avoid extra pressure on the suspended object for safety reasons.
 In future, this robotic arm project can be enhanced by interfacing this kit with a wireless camera such that the person controlling the robot can view the operation of the arm and gripper remotely.[2]
 
-WORKING OF PICK AND PLACE ROBOTIC ARM PROJECT
+### WORKING OF PICK AND PLACE ROBOTIC ARM PROJECT
 
 The simple steps can be followed for designing a working pick and place robotic arm using major hardware components such as motors, switches, battery, piece of metal and other discrete electrical and electronic components. These steps of how to make a robotic arm includes building wheels of robot using strips and motors and arm gripper.[3]
 
-## COMPONENTS
-# 1. Manipulator:
+ # COMPONENTS
+ 1. ## Manipulator:
 Just like the human arm, the robot consists of what is called a manipulator having several joints and links.
-# 2. Endeffector:
+ 2. ## Endeffector:
 The base of the manipulator is fixed to base support and at its other free end, the Endeffector is attached.
 The Endeffector is expected to perform tasks normally performed by the palm and finger arrangements of the human arm.
 The end-effector could be thought of as the "hand" on the end of the robotic arm. There are many possible end-effectors including a gripper, a vacuum pump, tweezers, scalpel, blowtorch, welder, spray gun, or just about anything that helps it do its job. Some robots can change end-effectors, and be reprogrammed for a different set of tasks.
 
-# 3. The Locomotion Device:
+3.##  The Locomotion Device:
 In the case of Human Beings the power for the movement of the arm, the palm and fingers is provided by muscles. For the robot the power for the movement (locomotion) is provided by the motors. The motors used for providing locomotion in robots are of three types depending on the source of energy: Electric, Hydraulic or Pneumatic.
-# 4. The Controller:
+ 4.##  The Controller:
 The digital computer (both the hardware and the software) acts as a controller to the robot. The controller functions in a manner analogous to the human brain. With the help of this controller, the robot is able to carry out the assigned tasks. The controller directs and controls the movement of the Manipulator and the Endeffector. In other words, the controller controls the robot.
-# 5. The Sensors:
+ 5. ## The Sensors:
 Without the data supplied by the sense organs, the brain would be incapable of intelligence. In other words the controller (the computer) of the robot cannot do any meaningful task, if the robot is not with a component analogous to the sense organs of the human body. Thus, the fifth and the most important component of the robot is the set of sensors. Sensors are nothing but measuring instruments which measures quantities such as position, velocity, force, torque, proximity, temperature, etc. [4]
 
 # References
-# Cargo mover prototype 
+##  Cargo mover prototype 
 1)	https://youtu.be/P2r9u4wkjcc
 2)	https://youtu.be/Mmsnl_G-_V4
 3)	https://youtu.be/iDWMTnky2Ec
 4)	https://youtu.be/K-2HvJijF-o
 5)	https://youtu.be/tf7IEVTDjng
  
-REFERENCES:
+# REFERENCES:
 
 [1] www.i.stack.imgur.com
 http://www.edgefx.in/wp-content/uploads/2014/12/Pick-N-Place-Robot-Robotic-Arm-Receiver-Block-Diagram-by-Edgefxkits.com_.jpg
