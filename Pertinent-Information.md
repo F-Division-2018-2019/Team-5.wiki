@@ -4,7 +4,7 @@
 
  Introduction
 
- [1]
+ [1] 
 
 An order uses industrial robots to automate applications throughout your production line to save time and money. Industrial robots reduce waste and produce higher quality products with continuous precision. Robots can also handle the most tedious and dangerous manufacturing applications to keep your workers safe, healthy and motivated.
 Robot Work integrates new and reconditioned robot system for wide spectrum of robotic application. Our robot integration experience and knowledge are a great benefit to our customers. We want your production line to run as smooth and efficiently as possible and can identify the best robot solution for your specific application requirements.
