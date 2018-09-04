@@ -1,0 +1,1 @@
+Just like the human arm, the robot consists of what is called a manipulator having several joints and links.
