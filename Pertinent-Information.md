@@ -4,6 +4,9 @@
 
  Introduction
 
+
+
+
  [1] 
 
 An order uses industrial robots to automate applications throughout your production line to save time and money. Industrial robots reduce waste and produce higher quality products with continuous precision. Robots can also handle the most tedious and dangerous manufacturing applications to keep your workers safe, healthy and motivated.
