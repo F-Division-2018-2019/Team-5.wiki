@@ -4,7 +4,7 @@
 
  Introduction
 
-
+![](http://4.imimg.com/data4/CA/YF/MY-8445550/pick-and-place-robotic-arm-500x500.jpg)
 
  [1] 
 
