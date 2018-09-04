@@ -33,8 +33,10 @@ Each industrial robot application requires unique end of arm tooling, specific r
     Author: 
 Publisher: PTI 
 Date: February 21, 2018
+
      Image source: Massachusetts Institute of Technology
-     Received from URL: https://indianexpress.com/article/technology/science/robot-system-  can-pick-and-sort-objects-study-5073147/[8]
+
+     Received from URL: https://indianexpress.com/article/technology/science/robot-system-can-pick-and-sort-objects-study-5073147/[8]
 2)SCARA co-bot 
  
 
