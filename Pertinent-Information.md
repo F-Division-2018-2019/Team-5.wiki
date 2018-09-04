@@ -99,13 +99,13 @@ The simple steps can be followed for designing a working pick and place robotic 
 
 #  1.  Manipulator:
 Just like the human arm, the robot consists of what is called a manipulator having several joints and links.
-
+                                  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgCV82oycm8thNv4XWPyox4uG80HScB1FM9l-cCuMPpQXxUk2W)
 #  2. Endeffector:
 The base of the manipulator is fixed to base support and at its other free end, the Endeffector is attached.
 The Endeffector is expected to perform tasks normally performed by the palm and finger arrangements of the human arm.
 The end-effector could be thought of as the "hand" on the end of the robotic arm. There are many possible end-effectors including a gripper, a vacuum pump, tweezers, scalpel, blowtorch, welder, spray gun, or just about anything that helps it do its job. Some robots can change end-effectors, and be reprogrammed for a different set of tasks.
 
-                                 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHHHaV3vw0_AYTRkN0NMDZ001rHA4UTOHsXjyuMGGhy4caIo5hLQ)
+                                 
 
 # 3. The Locomotion Device:
 In the case of Human Beings the power for the movement of the arm, the palm and fingers is provided by muscles. For the robot the power for the movement (locomotion) is provided by the motors. The motors used for providing locomotion in robots are of three types depending on the source of energy: Electric, Hydraulic or Pneumatic.
