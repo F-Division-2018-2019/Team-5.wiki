@@ -22,7 +22,7 @@ In a cargo warehouse facility daily thousands of various shape and sized boxes a
 |15|What is the function to be performed by the machine?|It should sense and work randomly|-----|------|Yes|
 
 
-Pair wise composition
+### Pair wise composition
 
 |****| Cost|User friendly|Time|Efficient|Orders|
 |-------|-----|-----|-------|------|------|
