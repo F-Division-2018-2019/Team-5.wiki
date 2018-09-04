@@ -1,4 +1,4 @@
-# 1. Manipulator:
+`# 1. Manipulator:### 
 Just like the human arm, the robot consists of what is called a manipulator having several joints and links.
 # 2. Endeffector:
 The base of the manipulator is fixed to base support and at its other free end, the Endeffector is attached.
