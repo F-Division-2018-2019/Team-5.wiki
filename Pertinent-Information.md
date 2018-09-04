@@ -47,7 +47,7 @@ Title:
 
 3)
 
- 
+ ![](https://static.scientificamerican.com/sciam/cache/file/CDFF2C6B-0EA4-4277-A1E6B81B9751BC4E.jpg?w=590&h=393&17B8AAE7-6A49-4658-BACEAB502A753586)
 
 	Author: Julian Smith
 Publisher: Scientific American
