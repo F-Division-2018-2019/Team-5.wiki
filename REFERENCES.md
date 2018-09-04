@@ -17,11 +17,11 @@ Author:Roel of Hamborg:Jacques Velried
 
 [4]www.yourarticlelibrary.com
 
-[5]: http://www.ros.org/news/robots/mobile-manipulators/
+[5] http://www.ros.org/news/robots/mobile-manipulators/
 
-[6]: https://www.robotics.org/content-detail.cfm/Industrial-Robotics-Industry-Insights/Force-and-Tactile-Sensors-Give-Robots-a-Feel-for-the-Job/content_id/7337
+[6] https://www.robotics.org/content-detail.cfm/Industrial-Robotics-Industry-Insights/Force-and-Tactile-Sensors-Give-Robots-a-Feel-for-the-Job/content_id/7337
 
-[7]: https://www.scientificamerican.com/article/robot-learning
+[7] https://www.scientificamerican.com/article/robot-learning
 
 [8]https://www.google.com/searchq=robot+that+sense+and+carries+the+object+to+respective+bins+in+cargo+warehouse&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjmiK70hprdAhUUbo8KHUgODfMQ_AUICigB&biw=1536&bih=747#imgrc=P9_DR0vqtlgAKM:
 
