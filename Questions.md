@@ -12,5 +12,8 @@
 |10|What should be the length of the conveyor?|1.5meter|------|Yes|------|
 |11|What are features excepted?|it should be more efficient|Yes|------|-------|
 |12|What are the materials to be used?|Its parts should be reusable.It should be rust resistant|Yes|------|------|
-|13|Should the machine be stationary?|it should be portable|Yes|-------|------| 
+|13|Should the machine be stationary?|it should be portable|Yes|-------|------|
+|14|How much power should the machine consume?|the machine should consume minimum power|Yes|------|------|
+
+|
 
