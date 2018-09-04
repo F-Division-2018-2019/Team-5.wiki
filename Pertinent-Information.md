@@ -102,7 +102,7 @@ The digital computer (both the hardware and the software) acts as a controller t
 # 5. The Sensors:
 Without the data supplied by the sense organs, the brain would be incapable of intelligence. In other words the controller (the computer) of the robot cannot do any meaningful task, if the robot is not with a component analogous to the sense organs of the human body. Thus, the fifth and the most important component of the robot is the set of sensors. Sensors are nothing but measuring instruments which measures quantities such as position, velocity, force, torque, proximity, temperature, etc. [4]
 
-References
+# References
 # Cargo mover prototype 
 1)	https://youtu.be/P2r9u4wkjcc
 2)	https://youtu.be/Mmsnl_G-_V4
