@@ -56,7 +56,7 @@ Date: -
 
  4)
 
- 
+ ![](https://images.indianexpress.com/2018/02/mit-sorting-robot-copy.jpg)
 Author: 
 Publisher:  Tanya M. Anandan, Contributing Editor 
 Robotic Industries Association
