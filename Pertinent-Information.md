@@ -17,7 +17,7 @@ Each industrial robot application requires unique end of arm tooling, specific r
 
 
 	
-1)	
+fig(1.2)	
 
 
 
@@ -36,7 +36,7 @@ Date: February 21, 2018
 
      Image source: Massachusetts Institute of Technology
      Received from URL: https://indianexpress.com/article/technology/science/robot-system-can-pick-and-sort-objects-study-5073147/[8]
-2)SCARA co-bot 
+fig(1.3)SCARA co-bot 
  
 
 
@@ -46,7 +46,7 @@ Author:
   Title: 
      Received from URL: https://www.google.com/search?q=robot+that+sense+and+carries+the+object+to+respective+bins+in+cargo+warehouse&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjmiK70hprdAhUUbo8KHUgODfMQ_AUICigB&biw=1536&bih=747#imgrc=P9_DR0vqtlgAKM:[9]
 
-3)
+fig(1.4)
 
  ![](https://static.scientificamerican.com/sciam/cache/file/CDFF2C6B-0EA4-4277-A1E6B81B9751BC4E.jpg?w=590&h=393&17B8AAE7-6A49-4658-BACEAB502A753586)
 
@@ -55,7 +55,7 @@ Publisher: Scientific American
 Date: - 
      Received from URL: https://www.scientificamerican.com/article/robot-learning/[7]
 
- 4)
+ fig(1.5)
 ![](https://www.robotics.org/userAssets/riaUploads/image/Jul2018_Robotic-Materials-RM2_Img5.png)
 Author: 
 Publisher:  Tanya M. Anandan, Contributing Editor 
@@ -64,7 +64,7 @@ Robotic Industries Association
 Title: 
      Received from URL: https://www.robotics.org/content-detail.cfm/Industrial-Robotics-Industry-Insights/Force-and-Tactile-Sensors-Give-Robots-a-Feel-for-the-Job/content_id/7337[6]
 
-5)UP1
+fig(1.6)UP1
  
 ![](http://www.ros.org/news/resources/2010/re2_automatic.drop.jpg)
 
