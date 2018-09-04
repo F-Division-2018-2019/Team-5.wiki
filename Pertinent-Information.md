@@ -17,7 +17,7 @@ Each industrial robot application requires unique end of arm tooling, specific r
 
 
 	
-1)	
+fig(2.1)	
 
 
 
