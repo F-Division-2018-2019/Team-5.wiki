@@ -1,15 +1,16 @@
 |SI|QUESTIONS|ANSWERS|OBJECTIVES|CONSTRAINTS|FUNCTIONS|
 |--|---------|-------|----------|-----------|---------|
-|1|What should the machine do?|---------|--------|--------|Yes|
-|2|How should the machine look?|-------|Yes|------|----|
-|3|How much it should cost?|-------|------|Yes|------|
-|4|Which types of boxes it should sense?|-------|-------|-----|yes|
-|5|How much boxes should it lift at a time?|------|------|Yes|-----|
-|6|How much space it should occupy?|-----|Yes|------|-------|
-|7|Weight of the boxes it should lift?|-----|Yes|------|-----|
-|8|How should the machine be operated?|------|------|-----|Yes|
-|9|Within how much time should it complete the work?|--------|------|Yes|------|
-|10|What should be the length of the conveyor?|-------|------|Yes|------|
-|11|What are features excepted?|-------|Yes|------|-------|
-|12|What are the materials to be used?|-------|Yes|------|------|
+|1|What should the machine do?|It should sense its respective bins |--------|--------|Yes|
+|2|How should the machine look?|It should be attractive|Yes|------|----|
+|3|How much it should cost?|Its cost should be less than Rs10000/-|------|Yes|------|
+|4|Which types of boxes it should sense?|According to its shape and size|Yes|-----|-----|
+|5|How much boxes should it lift at a time?|It should be able to carry 2 boxes at a time|------|Yes|-----|
+|6|How much space it should occupy?|Should occupy minimum space|Yes|------|-------|
+|7|Weight of the boxes it should lift?|minimum of 50kg|Yes|------|-----|
+|8|How should the machine be operated?|It should be an automated machine|------|-----|Yes|
+|9|Within how much time should it complete the work?|It should complete the work within 60 seconds |------|Yes|------|
+|10|What should be the length of the conveyor?|1.5meter|------|Yes|------|
+|11|What are features excepted?|it should be more efficient|Yes|------|-------|
+|12|What are the materials to be used?|Its parts should be reusable.It should be rust resistant|Yes|------|------|
+|13|Should the machine be stationary?|it should be portable|Yes|-------|------| 
 
