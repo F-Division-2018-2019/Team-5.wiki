@@ -55,7 +55,7 @@ Date: -
      Received from URL: https://www.scientificamerican.com/article/robot-learning/
 
  4)
-
+![](https://www.robotics.org/userAssets/riaUploads/image/Jul2018_Robotic-Materials-RM2_Img5.png)
 Author: 
 Publisher:  Tanya M. Anandan, Contributing Editor 
 Robotic Industries Association
