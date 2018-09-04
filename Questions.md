@@ -14,6 +14,4 @@
 |12|What are the materials to be used?|Its parts should be reusable.It should be rust resistant|Yes|------|------|
 |13|Should the machine be stationary?|it should be portable|Yes|-------|------|
 |14|How much power should the machine consume?|the machine should consume minimum power|Yes|------|------|
-
-|
-
+|15|What is the function to be performed by the machine?|It should sense and work randomly|-----|------|Yes|
