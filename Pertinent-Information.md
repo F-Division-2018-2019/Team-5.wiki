@@ -21,7 +21,7 @@ Existing models
 
 
 
-
+![](https://images.indianexpress.com/2018/02/mit-sorting-robot-copy.jpg)
 
 
 
