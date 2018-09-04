@@ -31,16 +31,16 @@ In a cargo warehouse facility daily thousands of various shape and sized boxes a
 |Time|1|1|****|1|3|
 |Efficient|0|0|0|****|0|
 
-Problem definition version1.1
+# Problem definition version1.1
 
 Design a automated machine such that it is attractive,occupy minimum space.It should be designed such that it is more efficient and consume less power.Its parts should be reuseful and rust resistant.The machine should be able to sense the boxes of desired shape and size and place it into respective bins. 
 
 
-Problem definition version1.2
+# Problem definition version1.2
 
 Design a automated machine such that it is attractive,occupy minimum space.It should be designed such that it is more efficient and consume less power.Its parts should be reusable and rust resistant.The machine should be able to sense the boxes of desired shape and size and place it into respective bins.it should also be portable.The machine should cost less than Rs10000/-. The length of the conveyor belt should be around 1.5 meters. It should be able to carry 2 boxes at a time.It should complete the work within 60 seconds. It should be capable of lifting the boxes which weighs more than 50kg. 
 
-Problem definition version1.3
+# Problem definition version1.3
 
 Design a automated machine such that it is attractive,occupy minimum space.It should be designed such that it is more efficient and consume less power.Its parts should be reusable and rust resistant.The machine should be able to sense the boxes of desired shape and size and place it into respective bins.it should also be portable.The machine should cost less than Rs10000/-. The length of the conveyor belt should be around 1.5 meters. It should be able to carry 2 boxes at a time.It should complete the work within 60 seconds. It should be capable of lifting the boxes which weighs more than 50kg.It should sense and work randomly. 
 
