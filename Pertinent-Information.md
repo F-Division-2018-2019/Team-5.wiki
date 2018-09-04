@@ -42,8 +42,9 @@ fig(1.3)SCARA co-bot
 
 Author: 
   Publisher: Kawasaki Robot
+
   Date: -
-  Title: 
+
      Received from URL: https://www.google.com/search?q=robot+that+sense+and+carries+the+object+to+respective+bins+in+cargo+warehouse&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjmiK70hprdAhUUbo8KHUgODfMQ_AUICigB&biw=1536&bih=747#imgrc=P9_DR0vqtlgAKM:[9]
 
 fig(1.4)
@@ -51,17 +52,21 @@ fig(1.4)
  ![](https://static.scientificamerican.com/sciam/cache/file/CDFF2C6B-0EA4-4277-A1E6B81B9751BC4E.jpg?w=590&h=393&17B8AAE7-6A49-4658-BACEAB502A753586)
 
 	Author: Julian Smith
-Publisher: Scientific American
-Date: - 
+
+     Publisher: Scientific American
+
+     Date: - 
      Received from URL: https://www.scientificamerican.com/article/robot-learning/[7]
 
  fig(1.5)
 ![](https://www.robotics.org/userAssets/riaUploads/image/Jul2018_Robotic-Materials-RM2_Img5.png)
-Author: 
+Author:
+ 
 Publisher:  Tanya M. Anandan, Contributing Editor 
 Robotic Industries Association
+
      Date: -27/07/2018
-Title: 
+ 
      Received from URL: https://www.robotics.org/content-detail.cfm/Industrial-Robotics-Industry-Insights/Force-and-Tactile-Sensors-Give-Robots-a-Feel-for-the-Job/content_id/7337[6]
 
 fig(1.6)UP1
@@ -70,8 +75,9 @@ fig(1.6)UP1
 
 Author: Kartik Tiwari
      Publisher:  Tully Foote  
+
      Date: January 14, 2016
-Title: 
+
      Received from URL: http://www.ros.org/news/robots/mobile-manipulators/[5]
 
 
@@ -91,6 +97,7 @@ The simple steps can be followed for designing a working pick and place robotic 
  # COMPONENTS
  1. #  Manipulator:
 Just like the human arm, the robot consists of what is called a manipulator having several joints and links.
+
  2.  # Endeffector:
 The base of the manipulator is fixed to base support and at its other free end, the Endeffector is attached.
 The Endeffector is expected to perform tasks normally performed by the palm and finger arrangements of the human arm.
@@ -98,12 +105,15 @@ The end-effector could be thought of as the "hand" on the end of the robotic arm
 
 3. # The Locomotion Device:
 In the case of Human Beings the power for the movement of the arm, the palm and fingers is provided by muscles. For the robot the power for the movement (locomotion) is provided by the motors. The motors used for providing locomotion in robots are of three types depending on the source of energy: Electric, Hydraulic or Pneumatic.
+
  4.#  The Controller:
 The digital computer (both the hardware and the software) acts as a controller to the robot. The controller functions in a manner analogous to the human brain. With the help of this controller, the robot is able to carry out the assigned tasks. The controller directs and controls the movement of the Manipulator and the Endeffector. In other words, the controller controls the robot.
+
  5.#  The Sensors:
 Without the data supplied by the sense organs, the brain would be incapable of intelligence. In other words the controller (the computer) of the robot cannot do any meaningful task, if the robot is not with a component analogous to the sense organs of the human body. Thus, the fifth and the most important component of the robot is the set of sensors. Sensors are nothing but measuring instruments which measures quantities such as position, velocity, force, torque, proximity, temperature, etc. [4]
 
 # SOURCES:
+
 ##Cargo mover prototype 
 1)	https://youtu.be/P2r9u4wkjcc
 2)	https://youtu.be/Mmsnl_G-_V4
