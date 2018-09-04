@@ -4,6 +4,7 @@
 3)	https://youtu.be/iDWMTnky2Ec
 4)	https://youtu.be/K-2HvJijF-o
 5)	https://youtu.be/tf7IEVTDjng
+ 
 REFERENCES:
 1] www.i.stack.imgur.com
 http://www.edgefx.in/wp-content/uploads/2014/12/Pick-N-Place-Robot-Robotic-Arm-Receiver-Block-Diagram-by-Edgefxkits.com_.jpg
