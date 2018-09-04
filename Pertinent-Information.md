@@ -66,6 +66,7 @@ Title:
 
 6)UP1
  
+![](http://www.ros.org/news/resources/2010/re2_automatic.drop.jpg)
 
 Author: Kartik Tiwari
      Publisher:  Tully Foote  
