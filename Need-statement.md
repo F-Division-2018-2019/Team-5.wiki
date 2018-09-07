@@ -7,7 +7,7 @@ In a cargo warehouse facility daily thousands of various shape and sized boxes a
 |--|---------|-------|----------|-----------|---------|
 |1|What should the machine do?|It should sense its respective bins |--------|--------|Yes|
 |2|How should the machine look?|It should be attractive|Yes|------|----|
-|3|How much it should cost?|Its cost should be less than Rs10000/-|------|Yes|------|
+|3|How much it should cost?|Its cost should be less than Rs5000/-|------|Yes|------|
 |4|Which types of boxes it should sense?|According to its shape and size|Yes|-----|-----|
 |5|How much boxes should it lift at a time?|It should be able to carry 2 boxes at a time|-----|Yes|-----|
 |6|How much space it should occupy?|Should occupy minimum space|Yes|------|-------|
