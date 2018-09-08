@@ -116,7 +116,39 @@ Without the data supplied by the sense organs, the brain would be incapable of i
 
  ###  6.CONVEYOR BELT
 A conveyor belt is the carrying medium of a belt conveyor system. A belt conveyor system is one of many types of conveyor system. A belt conveyor system consists of two or more pulleys, with an endless loop of carrying medium-the conveyor belt- that rotates about them. One or both of the pulleys are powered, moving the belt and the material on the belt forward. The powered pulley is called the drive pulley while the unpowered pulley is called the idler pulley. There are two main industrial classes of belt conveyors. Those in general material handing such as those moving boxes along inside a factory and bulk material handing such as those used to transport large volumes of resources and agriculture materials, such as grains, salt, coal, sand, overburden .
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fcdn5.vectorstock.com%2Fi%2F1000x1000%2F15%2F04%2Fcartoon-conveyor-belt-vector-13711504.jpg&imgrefurl=https%3A%2F%2Fwww.vectorstock.com%2Froyalty-free-vector%2Fcartoon-conveyor-belt-vector-13711504&docid=2AxqArqXSRFAiM&tbnid=Ok7iENw0QnFHGM%3A&vet=10ahUKEwjkvsK_nKvdAhXVfX0KHXrPD3UQMwjsASgHMAc..i&w=1000&h=780&bih=747&biw=1536&q=conveyor%20belt&ved=0ahUKEwjkvsK_nKvdAhXVfX0KHXrPD3UQMwjsASgHMAc&iact=mrc&uact=8)
+
+https://www.google.com/imgres?imgurl=https%3A%2F%2Fraymondhandling.com%2Fwp-content%2Fuploads%2F2015%2F03%2FBelt_conveyor.jpg&imgrefurl=https%3A%2F%2Fraymondhandling.com%2Fdictionary%2Fbelt-conveyor%2F&docid=RRh8DrCSOPewcM&tbnid=dvrZ9EISwfkt5M%3A&vet=10ahUKEwiMsMGKn6vdAhXDWisKHRqdAiYQMwjuASgJMAk..i&w=2048&h=1536&bih=747&biw=1536&q=conveyor%20belt&ved=0ahUKEwiMsMGKn6vdAhXDWisKHRqdAiYQMwjuASgJMAk&iact=mrc&uact=8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # SOURCES:
 
