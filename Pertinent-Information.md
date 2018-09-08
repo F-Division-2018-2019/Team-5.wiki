@@ -113,7 +113,8 @@ The digital computer (both the hardware and the software) acts as a controller t
  
 ### 5. Sensors:
 Without the data supplied by the sense organs, the brain would be incapable of intelligence. In other words the controller(computer) of the robot cannot do meaningful task, if the robot is not with the components analogues to the sense organs of the human body. Thus, the fifth and the most important component of the robot is the set of sensors. Sensors are nothing but the measuring instrument which measures quantities such as position, velocity, force, torque, proximity, temperature etc.[4]
-
+ ###  6.CONVEYOR BELT
+A conveyor belt is the carrying medium of a belt conveyor system. A belt conveyor system is one of many types of conveyor system. A belt conveyor system consists of two or more pulleys, with an endless loop of carrying medium-the conveyor belt- that rotates about them. One or both of the pulleys are powered, moving the belt and the material on the belt forward. The powered pulley is called the drive pulley while the unpowered pulley is called the idler pulley. There are two main industrial classes of belt conveyors. Those in general material handing such as those moving boxes along inside a factory and bulk material handing such as those used to transport large volumes of resources and agriculture materials, such as grains, salt, coal, sand, overburden .
 
 # SOURCES:
 
