@@ -15,6 +15,6 @@ Problem definition
 |S.no.|INPUT|OUTPUT|
 |-----|------|-----|
 |1.|Energy|heat|
-|2.|sensors|sound|
-|3.|cargo|cargo to respective bin|
-|4.|---|motion|
+|2.|sensors|detecting suitable cargo|
+|3.|cargo|sound|
+|4.||motion|
