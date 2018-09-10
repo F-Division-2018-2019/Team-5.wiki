@@ -103,6 +103,14 @@ the base of the manipulator is fixed to base support and its other free end, the
 The end-effector is expected to perform tasks normally performed by the palm and finger arrangements of the human arm.
 
 the end-effector could be thought of as the "hand" on the end of the robotic arm . There are many possible end-effectors including a gripper, a vacuum pump, tweezers, scalpel, blowtorch, welder, spray gun, or just about anything that helps it do its job. Some robots can change end-effectors and be reprogramed for a different set of tasks.
+End effectors may consist of a gripper or a tool. When referring to robotic prehension there are four general categories of robot grippers, these are:
+
+Impactive – jaws or claws which physically grasp by direct impact upon the object.
+Ingressive – pins, needles or hackles which physically penetrate the surface of the object (used in textile, carbon and glass fibre handling).
+Astrictive – suction[vague] forces applied to the objects surface (whether by vacuum, magneto- or electroadhesion).
+Contigutive – requiring direct contact for adhesion to take place (such as glue, surface tension or freezing).[10]      ![](https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjA2-PS_rDdAhUMPY8KHTNRB4QQjRx6BAgBEAU&url=http%3A%2F%2Fwww.wikiwand.com%2Fen%2FRobot_end_effector&psig=AOvVaw27pk26fOq7nZB_kUCNzEaQ&ust=1536687892682212)
+
+
 
 ### 3.The Locomotion Device:
 In case of human beings the power for the movement of the arm, the palm  and fingers is provided by muscles. For the robot the power for the movement(locomotion) is provided by the motors. The motors used for providing locomotion in robots are of three types depending on the source of energy: Electric, Hydraulic or Pneumatic. 
@@ -180,7 +188,7 @@ Author: Roel of Hamborg: Jacques Velried
 [8]https://www.google.com/searchq=robot+that+sense+and+carries+the+object+to+respective+bins+in+cargo+warehouse&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjmiK70hprdAhUUbo8KHUgODfMQ_AUICigB&biw=1536&bih=747#imgrc=P9_DR0vqtlgAKM:
 
 [9]: https://indianexpress.com/article/technology/science/robot-system-
-
+[10]www.wikiwand.com
 
 
 
