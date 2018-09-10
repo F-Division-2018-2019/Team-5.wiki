@@ -11,3 +11,10 @@ Problem definition
 |2.Sense the box|Touching the box|Sensing the size|Sencing the colour|Sensing the bar code|
 |3.Pick and drop the box|Vaccum|With arms|Magnetic|Lifting box from bottom|
 |4.Sense the respective bin|Touching the bin|Sensing the colour of bin|Scanning the bar code of bin|Matching the box shape with bin|
+# # INPUT AND OUTPUT OF THE FUNCTION:
+|S.no.|INPUT|OUTPUT|
+|-----|------|-----|
+|1.|Energy|heat|
+|2.|sensors|sound|
+|3.|cargo|cargo to respective bin|
+|4.|---|motion|
