@@ -5,5 +5,9 @@ Problem definition
 ## USE CASE DIAGRAM:
 ![](https://user-images.githubusercontent.com/42737625/45304432-b6d35f00-b535-11e8-84b4-74011d8cc8d2.PNG)!
 
-|FUNCTIONS|MEANS 1--|MEANS 2|MEANS 3|MEANS 4|
+|FUNCTIONS|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
 |----------|---------|---------|---------|---------|
+|1.Extend the arms|Cylindrical|Spherical|Articulated|Scara|
+|2.Sense the box|Touching the box|Sensing the size|Sencing the colour|Sensing the bar code|
+|3.Pick and drop the box|Vaccum|With arms|Magnetic|Lifting box from bottom|
+|4.Sense the respective bin|Touching the bin|Sensing the colour of bin|Scanning the bar code of bin|Matching the box shape with bin|
