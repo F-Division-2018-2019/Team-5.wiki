@@ -5,5 +5,5 @@ Problem definition
 ## USE CASE DIAGRAM:
 ![](https://user-images.githubusercontent.com/42737625/45304432-b6d35f00-b535-11e8-84b4-74011d8cc8d2.PNG)!
 
-
-  
+|FUNCTIONS|MEANS 1--|MEANS 2|MEANS 3|MEANS 4|
+|----------|---------|---------|---------|---------|
