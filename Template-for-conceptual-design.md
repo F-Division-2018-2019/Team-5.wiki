@@ -3,6 +3,7 @@ Problem definition
 
 
 ## USE CASE DIAGRAM:
+![](https://user-images.githubusercontent.com/42737625/45354181-bd67e200-b5da-11e8-9477-1ba037669f98.PNG)
 
 
 |FUNCTIONS|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
