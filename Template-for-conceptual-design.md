@@ -7,10 +7,10 @@ Problem definition
 
 |FUNCTIONS|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
 |----------|---------|---------|---------|---------|
-|1.Extend the arms|Cylindrical|Spherical|Articulated|Scara|
-|2.Sense the box|Touching the box|Sensing the size|Sencing the colour|Sensing the bar code|
-|3.Pick and drop the box|Vaccum|With arms|Magnetic|Lifting box from bottom|
-|4.Sense the respective bin|Touching the bin|Sensing the colour of bin|Scanning the bar code of bin|Matching the box shape with bin|
+|1.movement of the arms|Cylindrical|Spherical|Articulated|Scara|
+|2.Sense the box|Touching the box|Sensing the size|Sensing the color|Scanning the bar code|
+|3.Pick the box|Vacuum|With arms|Magnetic|Lifting box from bottom|
+|4.Sense the respective bin|Touching the bin|Sensing the color of bin|Scanning the bar code of bin|Matching the box shape with bin|
 # # INPUT AND OUTPUT OF THE FUNCTION:
 |S.no.|INPUT|OUTPUT|
 |-----|------|-----|
