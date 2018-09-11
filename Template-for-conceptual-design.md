@@ -8,7 +8,7 @@ Problem definition
 
 |FUNCTIONS|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
 |----------|---------|---------|---------|---------|
-|1.movement of the arms|Cylindrical|Spherical|Articulated|Scara|
+|1.Movement of the arms|Cylindrical|Spherical|Articulated|Scara|
 |2.Sense the box|Touching the box|Sensing the size|Sensing the color|Scanning the bar code|
 |3.Pick the box|Vacuum|With arms|Magnetic|lifting the box with slider|
 |4.Dropping the box|Touching the bin|Matching the color of bin|Scanning the bar code of bin|Matching the box shape with bin|
@@ -16,6 +16,6 @@ Problem definition
 |S.no.|INPUT|OUTPUT|
 |-----|------|-----|
 |1.|Energy|heat|
-|2.|sensors|detecting suitable cargo|
-|3.|cargo|sound|
-|4.||motion|
+|2.|Sensors|detecting suitable cargo|
+|3.|Cargo|sound|
+|4.||Motion|
