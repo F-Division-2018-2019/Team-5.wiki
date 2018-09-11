@@ -16,9 +16,9 @@
   ### INPUT AND OUTPUT OF THE FUNCTION:
 |S.no.|INPUT|OUTPUT|
 |-----|------|-----|
-|1.|Power supply|heat|
-|2.|Sensors|detecting suitable cargo|
-|3.|Cargo|sound|
-|4.||Motion|
+|1|Power supply|heat|
+|2|Sensors|detecting suitable cargo|
+|3|Cargo|sound|
+|4||Motion|
 ![](https://user-images.githubusercontent.com/42735430/45357983-a7135380-b5e5-11e8-9775-41f58eadd7bd.png)
 ![](https://user-images.githubusercontent.com/42735430/45356675-8b0db300-b5e1-11e8-92d4-46222fefe0ef.PNG)
