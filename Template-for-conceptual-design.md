@@ -16,7 +16,7 @@ Problem definition
 # # INPUT AND OUTPUT OF THE FUNCTION:
 |S.no.|INPUT|OUTPUT|
 |-----|------|-----|
-|1.|Energy|heat|
+|1.|Power supply|heat|
 |2.|Sensors|detecting suitable cargo|
 |3.|Cargo|sound|
 |4.||Motion|
