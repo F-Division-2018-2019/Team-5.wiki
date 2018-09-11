@@ -12,6 +12,7 @@ Problem definition
 |2.Sense the box|Touching the box|Sensing the size|Sensing the color|Scanning the bar code|
 |3.Pick the box|Vacuum|With arms|Magnetic|lifting the box with slider|
 |4.Dropping the box|Touching the bin|Matching the color of bin|Scanning the bar code of bin|Matching the box shape with bin|
+|5.Display the workdone|Digital|Through voice|     |     |
 # # INPUT AND OUTPUT OF THE FUNCTION:
 |S.no.|INPUT|OUTPUT|
 |-----|------|-----|
