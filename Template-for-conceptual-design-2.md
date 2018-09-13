@@ -4,6 +4,16 @@
 ## USE CASE DIAGRAM:
 ![](https://user-images.githubusercontent.com/42737625/45471540-06d93e00-b74f-11e8-8427-327fceaa1f8e.PNG)
 
+
+ ### INPUT AND OUTPUT OF THE FUNCTION:
+|S.no.|INPUT|OUTPUT|
+|-----|------|-----|
+|1|Power supply|heat|
+|2|Sensors|detecting suitable cargo|
+|3|Cargo|sound|
+|4||Motion|
+
+
 ## BLACK BOX:
 ![](https://user-images.githubusercontent.com/42737625/45471803-d645d400-b74f-11e8-8142-4948d4b0e1e9.PNG)
 
