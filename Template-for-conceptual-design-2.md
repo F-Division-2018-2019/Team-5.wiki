@@ -8,10 +8,9 @@
  ### INPUT AND OUTPUT OF THE FUNCTION:
 |S.no.|INPUT|OUTPUT|
 |-----|------|-----|
-|1|Power supply|heat|
-|2|Sensors|detecting suitable cargo|
-|3|Cargo|sound|
-|4||Motion|
+|1|Power supply|pick and drop box|
+|2|switch on|display the workdone|
+|3|Cargo box|cargo box|
 
 
 ## BLACK BOX:
