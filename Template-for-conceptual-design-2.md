@@ -5,6 +5,10 @@
 ![](https://user-images.githubusercontent.com/42737625/45471540-06d93e00-b74f-11e8-8427-327fceaa1f8e.PNG)
 
 ## BLACK BOX:
+![](https://user-images.githubusercontent.com/42737625/45471803-d645d400-b74f-11e8-8142-4948d4b0e1e9.PNG)
+
+## GLASS BOX:
+
 
 
 ## Morphological chart:
