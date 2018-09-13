@@ -4,6 +4,9 @@
 ## USE CASE DIAGRAM:
 ![](https://user-images.githubusercontent.com/42737625/45471540-06d93e00-b74f-11e8-8427-327fceaa1f8e.PNG)
 
+## BLACK BOX:
+
+
 ## Morphological chart:
 
 |Sl.No|Functions|Means.1|Means.2|Means.3|Means.4|
