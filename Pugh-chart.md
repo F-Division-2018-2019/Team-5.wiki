@@ -22,9 +22,13 @@ Assigning weightage for the stated objectives
 |Cost|6|
 
 PUGH chart
+
 |Objectives|Concept1|Concept2|Concept3|Concept4|
 |-----------|--------|--------|--------|--------|
 |Safety|dattum|-|0|0|
 |Ease of use|dattum|-|0|0|
 |Poratbility|dattum|-|-|-|
-|Use of standard parts|dattum
+|Use of standard parts|dattum|+|-|-|
+|Cost|dattum|+|-|-|
+
+
