@@ -10,6 +10,11 @@ Objectives
 
 5.Cost
 
+6.Attractive
+
+7.Efficiency
+
+8.Less power consumption
 
 Assigning weightage for the stated objectives
 
@@ -20,15 +25,21 @@ Assigning weightage for the stated objectives
 |Portability|6|
 |Use of standard parts|7|
 |Cost|6|
+|Attractive|5|
+|Efficiency|8|
+|Less power consumption|7|
 
 PUGH chart
 
 |Objectives|Concept1|Concept2|Concept3|Concept4|
 |-----------|--------|--------|--------|--------|
-|Safety|dattum|-|0|0|
-|Ease of use|dattum|-|0|0|
+|Safety|dattum|-|+|++|
+|Ease of use|dattum|0|+|+|
 |Poratbility|dattum|-|-|-|
-|Use of standard parts|dattum|+|-|-|
+|Use of standard parts|dattum|+|-|+|
 |Cost|dattum|+|-|-|
+|Attractive|dattum|+|+|+|
+|Effeciency|dattum|+|++|++|
+|Less power consumption|dattum|+|0|-|
 
 
