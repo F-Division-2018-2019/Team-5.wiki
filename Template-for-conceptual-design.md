@@ -27,7 +27,7 @@
 |------|---------|-------|-------|-------|-------|
 |1|Storage unit|Funnel|Inclined tray|Rectangular|Cylindrical|
 |2|Identification of boxes|color sensor|Image sensor|Bar code|Shape and size|
-|3|Place box into bins|Robotic|Vacuum|Magnetic|Sliding of bins|
+|3|Place box into bins|Robotic|Vacuum|Hook|Sliding of bins|
 |4|Display number of boxes|LCD|Voice|Beep sound|LED| 
 
 ## 
