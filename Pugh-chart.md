@@ -83,4 +83,4 @@ PUGH chart
 
 
 
-    So,selected design is Concepual design 4
+    So,selected design is Conceptual design 4
