@@ -41,9 +41,9 @@ PUGH chart
 |Attractive|dattum|+|+|+|
 |Effeciency|dattum|+|++|++|
 |Less power consumption|dattum|+|0|-|
-|+score| |33|38|54|
-|-score| |-21|-19|-19|
-|total| |12|19|35|
+|+score|0 |33|38|54|
+|-score|0 |-21|-19|-19|
+|total|0 |12|19|35|
 
 
 |Concept No.|Objective|score|justification|
