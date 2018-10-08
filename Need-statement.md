@@ -38,7 +38,7 @@ Design a automated machine such that it is attractive,occupy minimum space.It sh
 
 # Problem definition version1.2
 
-Design a automated machine such that it is attractive,occupy minimum space.It should be designed such that it is more efficient and consume less power.Its parts should be reusable and rust resistant.The machine should be able to sense the boxes of desired shape,size and place it into respective bins.it should also be portable.The machine should cost less than Rs10000/-. The length of the conveyor belt should be around 60cms.
+Design a automated machine such that it is attractive,occupy minimum space.It should be designed such that it is more efficient and consume less power.Its parts should be reusable and rust resistant.The machine should be able to sense the boxes of desired shape,size and place it into respective bins.it should also be portable.The machine should cost less than Rs5000/-. The length of the conveyor belt should be around 60cms.
 
 # Problem definition version1.3
 
