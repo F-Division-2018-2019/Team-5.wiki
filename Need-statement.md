@@ -21,35 +21,51 @@ In a cargo warehouse facility daily thousands of various shape and sized boxes a
 |14|How much power should the machine consume?|the machine should consume minimum power|Yes|------|------|
 |15|What is the function to be performed by the machine?|It should sense and work randomly|-----|------|Yes|
 
-Objectives
+Objectives  
+
 1)Attractive
+
 2)Colour sensitive
+
 3)More efficient
+
 4)Its parts should be reusable and rust resistant
+
 5)Consume minimum power
+
 6)Portable
 
 Constrains
+
 1)Its costs should be less than Rs5000/-
+
 2)it should be able to pick one box at a time
+
 3)weight of the box must be maximum of 50 gms
+
 4)it should complete the work within in 60 seconds
+
 5)length of the conveyor 60 cms
 
 Functions
+
 1)Sense its respective bin
-2)It should be an automated machine 
+
+2)It should be an automated machine
+ 
 3)It should sense and work randomly
 
 
 ### Pair wise composition
 
-|****| Attractive|User friendly|Time|Efficient|Orders|
-|-------|-----|-----|-------|------|------|
-|Cost| ****|1|0|0|1|
-|User friendly|0|****|1|1|2|
-|Time|1|1|****|1|3|
-|Efficient|0|0|0|****|0|
+|****| Attractive|Color sensitive|Efficient|Reusable and rust resistant|consume minimum power|portable|Orders|
+|-------|-----|-----|-------|------|------|--------|--------|
+|Attractive| ****|0|0|0|0|0|0|
+|Color sensitive|1|****|1|1|1|1||5|
+|Efficient|1|0|****|1|0|0|2|
+|Reusable and rust resistant|1|0|0|****|0|0|1|
+|Consume minimum power|1|0|0|1|****|1|3|
+|Portable|1|0|0|1|1|****|3|
 
 
 # Problem definition version1.1
