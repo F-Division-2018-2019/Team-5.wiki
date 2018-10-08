@@ -70,7 +70,7 @@ In a cargo warehouse facility daily thousands of various shape and sized boxes a
 
 # Problem definition version1.1
 
-Design a automated machine such that it is attractive,occupy minimum space.It should be designed such that it is more efficient and consume less power.Its parts should be reuseful and rust resistant.The machine should be able to sense the boxes of desired shape and size and place it into respective bins. 
+Design a automated machine such that it is attractive and portable.It should be designed such that it is more efficient and consume less power.Its parts should be reusable and rust resistant.The machine should be able to sense the boxes of desired color and place it into respective bins. 
 
 
 # Problem definition version1.2
