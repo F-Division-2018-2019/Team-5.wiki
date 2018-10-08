@@ -129,6 +129,7 @@ A conveyor belt is the carrying medium of a belt conveyor system. A belt conveyo
 
 https://www.google.com/imgres?imgurl=https%3A%2F%2Fraymondhandling.com%2Fwp-content%2Fuploads%2F2015%2F03%2FBelt_conveyor.jpg&imgrefurl=https%3A%2F%2Fraymondhandling.com%2Fdictionary%2Fbelt-conveyor%2F&docid=RRh8DrCSOPewcM&tbnid=dvrZ9EISwfkt5M%3A&vet=10ahUKEwiMsMGKn6vdAhXDWisKHRqdAiYQMwjuASgJMAk..i&w=2048&h=1536&bih=747&biw=1536&q=conveyor%20belt&ved=0ahUKEwiMsMGKn6vdAhXDWisKHRqdAiYQMwjuASgJMAk&iact=mrc&uact=8
 
+7.![](https://rukminim1.flixcart.com/image/1664/1664/j8684280/learning-toy/w/5/x/12-volt-dc-motor-aptechdeals-original-imaey75jfj968mde.jpeg?q=90)
 
 
 |sl.no|electrical parts|mechanical parts|
