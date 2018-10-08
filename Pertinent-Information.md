@@ -75,6 +75,8 @@ Author: Kartik Tiwari
 
      Received from URL: http://www.ros.org/news/robots/mobile-manipulators/[5]
 
+![](https://www.bing.com/images/search?view=detailV2&ccid=UC%2fUcr%2b0&id=844C950BB58AEC139C7AC46FF0E646BF9D81F932&thid=OIP.UC_Ucr-0LDchIjLAkHqjfgHaEu&mediaurl=http%3a%2f%2fwww.designworldonline.com%2fuploads%2fImagegallery%2fPick-and-Place-mechanism.jpg&exph=319&expw=500&q=pick+and+place+robot+with+vaccuum+mechanism&simid=607988701105818641&selectedIndex=4)
+
 
 
 ### PICK AND PLACE ROBOTIC ARM TRANSMITTER BLOCK DIAGRAM 
