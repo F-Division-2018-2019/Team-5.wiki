@@ -21,7 +21,7 @@ In a cargo warehouse facility daily thousands of various shape and sized boxes a
 |14|How much power should the machine consume?|the machine should consume minimum power|Yes|------|------|
 |15|What is the function to be performed by the machine?|It should sense and work randomly|-----|------|Yes|
 
-Objectives  
+### Objectives  
 
 1)Attractive
 
@@ -35,7 +35,7 @@ Objectives
 
 6)Portable
 
-Constrains
+## Constrains
 
 1)Its costs should be less than Rs5000/-
 
@@ -47,7 +47,7 @@ Constrains
 
 5)length of the conveyor 60 cms
 
-Functions
+### Functions
 
 1)Sense its respective bin
 
@@ -61,7 +61,7 @@ Functions
 |****| Attractive|Color sensitive|Efficient|Reusable and rust resistant|consume minimum power|portable|Orders|
 |-------|-----|-----|-------|------|------|--------|--------|
 |Attractive| ****|0|0|0|0|0|0|
-|Color sensitive|1|****|1|1|1|1||5|
+|Color sensitive|1|****|1|1|1|1|5|
 |Efficient|1|0|****|1|0|0|2|
 |Reusable and rust resistant|1|0|0|****|0|0|1|
 |Consume minimum power|1|0|0|1|****|1|3|
