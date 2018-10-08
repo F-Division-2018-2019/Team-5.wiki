@@ -129,6 +129,17 @@ https://www.google.com/imgres?imgurl=https%3A%2F%2Fraymondhandling.com%2Fwp-cont
 
 
 
+|sl no.| Components or parts used | Mechanism or working principle identified |
+       
+
+|------|--------------------------|------------------------------------------|
+       |electronics|mechanical   |
+|------|--------------------------|-------------------------------------------|
+
+
+
+
+
 
 
 
