@@ -129,16 +129,12 @@ https://www.google.com/imgres?imgurl=https%3A%2F%2Fraymondhandling.com%2Fwp-cont
 
 
 
-|sl no.| Components or parts used | Mechanism or working principle identified |
-|------|--------------------------|-------------------------------------------|       
-|------|electronics | mechanical  |                                           |
-|------|                          |                                           |
-
-
-
-
-
-
+|sl.no|electrical parts|mechanical parts|
+|-----|----------------|----------------|
+|1    |DC motor        |Conveyor        |
+|2    |Sensors         |links           |
+|3    |Digital Display |storage unit    |
+|4    |Joy stick       |collective bins |         |
 
 
 
