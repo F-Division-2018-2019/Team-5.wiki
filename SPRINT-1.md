@@ -1,6 +1,6 @@
 
 ## SUBSYSTEM IDENTIFIED:
-conveyor belt 
+# conveyor belt 
 
 ## CIRCUIT DIAGRAM 
 
