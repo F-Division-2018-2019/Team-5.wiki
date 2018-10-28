@@ -1,4 +1,6 @@
+## CONCEPT 1:
 
+![](https://user-images.githubusercontent.com/42737625/47612855-27641a00-daa9-11e8-8f14-991e1fe95ea8.PNG)
 
 ## CONCEPT 2: 
 ![](https://user-images.githubusercontent.com/42737625/47431846-79abef00-d7ba-11e8-8de3-9a3e04100928.PNG)
