@@ -10,6 +10,8 @@
 ![](https://user-images.githubusercontent.com/42737625/47432450-c643fa00-d7bb-11e8-9cda-d19114ee990f.PNG)
 
 
+Selected design is 4th concept.
+## Subsystem of concept 4th
 
 ## ![](https://user-images.githubusercontent.com/42737625/47612626-bb7fb280-daa4-11e8-9265-651a0f40e6db.PNG)
 
