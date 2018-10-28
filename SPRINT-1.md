@@ -12,9 +12,13 @@
 ![](https://user-images.githubusercontent.com/42735430/47603217-963c6700-da06-11e8-8702-cff08e4ce33f.PNG)
 
 
+## BILL OF MATERIALS(BOM)
+
+
 SL.NO | NAME OF MATERIALS |MATERIALS MADE WITH |DESCRIPTION |QUANTITY |FABRICATION |
 ------|-------------------|--------------------|------------|---------|------------|
 1 |conveyor belt|metal strip |60 cm,tough and tensile |1 |cutting |
 2 |axil |metal |round and tough |1 |- |
 3 |dc motor |- |12 v |1 |- |
-4 |nuts |iron |- |- |- |
+4 |nuts |iron |- |8 |- |
+5 |bolts|iron|-|20 |- |
