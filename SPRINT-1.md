@@ -17,8 +17,8 @@
 
 SL.NO | NAME OF MATERIALS |MATERIALS MADE WITH |DESCRIPTION |QUANTITY |FABRICATION |
 ------|-------------------|--------------------|------------|---------|------------|
-1 |conveyor belt|metal strip |60 cm,tough and tensile |1 |cutting |
-2 |axil |metal |round and tough |1 |- |
+1 |conveyor belt|crape band |30 cm,tough and tensile |1 |cutting |
+2 |axil |acrylic sheet |round and tough |1 |- |
 3 |dc motor |- |12 v |1 |- |
 4 |nuts |iron |- |8 |- |
 5 |bolts|iron|-|20 |- |
