@@ -8,7 +8,7 @@
 
 ## FLOW CHART
 
-![](https://user-images.githubusercontent.com/42735430/47603217-963c6700-da06-11e8-8702-cff08e4ce33f.PNG)
+
 
 
 ## BILL OF MATERIALS(BOM)
