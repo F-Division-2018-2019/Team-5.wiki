@@ -8,6 +8,9 @@
 
 ## FLOW CHART
 
+![flowchart sprint1](https://user-images.githubusercontent.com/42735612/49496916-1919d280-f88d-11e8-8277-29794240f145.PNG)
+
+
 
 
 
