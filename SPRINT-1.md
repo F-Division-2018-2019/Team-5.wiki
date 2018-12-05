@@ -3,7 +3,8 @@
 ##  CONVEYOR BELT
 ### CIRCUIT DIAGRAM 
 
-https://www.circuito.io/app?components=9442,11061,12285,13959
+![sprint1](https://user-images.githubusercontent.com/42735612/49493866-ae17ce00-f883-11e8-991c-39000ce24465.PNG)
+
 
 ## FLOW CHART
 
