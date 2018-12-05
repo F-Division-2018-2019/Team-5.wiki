@@ -26,7 +26,6 @@ SL.NO | NAME OF MATERIALS |MATERIALS MADE WITH |DESCRIPTION |QUANTITY |FABRICATI
 ------|-------------------|--------------------|------------|---------|------------|
 1 |body of robotic arm and gripper|acrylic sheet|round and tough |1 |- |
 2 |servo motor |- |- |4|- |
-3 |dc motor |- |30 rpm,12v |1 |- |
-4 |nuts |iron |- |8 |- |
-5 |bolts|iron|-|8 |- |
-6 |foam sheet|-|- | 1 |cutting|
+3 |nuts |iron |- |8 |- |
+4 |bolts|iron|-|8 |- |
+5 |foam sheet|-|- | 1 |cutting|
