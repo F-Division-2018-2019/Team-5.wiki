@@ -26,3 +26,5 @@ SL.NO | NAME OF MATERIALS |MATERIALS MADE WITH |DESCRIPTION |QUANTITY |FABRICATI
 5 |Ultrasonic sensor |- |HC-SR04 | 1 |-|
 6 |bolts|iron|-|20 |- |
 7 |Arduino Mega|-| AT2560| 1 |-|
+
+## 3d model
