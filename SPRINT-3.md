@@ -13,3 +13,7 @@ SL.NO | NAME OF MATERIALS |MATERIALS MADE WITH |DESCRIPTION |QUANTITY |FABRICATI
 8 |body of robotic arm and gripper|acrylic sheet|round and tough |1 |- |
 9 |servo motor |- |- |4|- |
 10|foam sheet|-|- | 1 |cutting|
+
+## FLOW CHART
+
+![](https://user-images.githubusercontent.com/42737625/49557723-96495400-f92e-11e8-975e-bf1d0eb7b2d0.PNG)
