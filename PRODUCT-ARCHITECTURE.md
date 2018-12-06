@@ -13,7 +13,8 @@
 # Selected design is 4th concept.
 ## Subsystem of concept 4.
 
-## ![](https://user-images.githubusercontent.com/42737625/47612626-bb7fb280-daa4-11e8-9265-651a0f40e6db.PNG)
+##
+![](https://user-images.githubusercontent.com/42735430/49556873-aca1e080-f92b-11e8-8126-561423fbdfcb.PNG)
 
 
 
